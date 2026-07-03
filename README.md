@@ -1,7 +1,6 @@
 # PT Semutara Semesta Abadi — Landing Page
 
-Landing page bilingual (EN/ID) untuk **PT Semutara Semesta Abadi**, perusahaan marketing dan commodity trading Indonesia yang menghubungkan produk lokal — khususnya pemanis alami seperti gula semut, gula aren, dan gula cair singkong — dengan pasar global.
-
+Landing page bilingual (EN/ID) untuk **PT Semutara Semesta Abadi**, PT Semutara Semesta Abadi adalah perusahaan perdagangan komoditas Indonesia yang menghubungkan petani, koperasi, dan UMKM dengan pasar global. Melalui produk pertanian berkualitas tinggi, rantai pasok yang andal, dan kemitraan yang berkelanjutan, kami membantu produk lokal Indonesia menjangkau peluang internasional.
 ## ✨ Fitur
 
 - **Bilingual EN/ID** — toggle bahasa disimpan di localStorage
